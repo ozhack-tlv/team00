@@ -33,13 +33,13 @@
 /* <OZ/> HACK brand colors (same as ozhack.dev). Use them as Tailwind classes:
    bg-ink, text-paper, text-mint, border-line, text-muted, text-dim, bg-ember ... */
 @theme {
-  --color-ink: #0a0f0e;
-  --color-paper: #f4f4f0;
-  --color-mint: #2de1c2;
+  --color-ink: #ffffff;
+  --color-paper: #111827;
+  --color-mint: #0d9488;
   --color-ember: #ff8a3d;
-  --color-muted: #9db5af;
-  --color-dim: #3e5a54;
-  --color-line: #1e2e2a;
+  --color-muted: #4b5563;
+  --color-dim: #6b7280;
+  --color-line: #e5e7eb;
   --font-sans: "Heebo", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
 }
