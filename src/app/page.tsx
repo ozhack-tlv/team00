@@ -11,8 +11,8 @@ export default function Home() {
         <section className="flex flex-col gap-4">
           <Label>HELLO, WORLD</Label>
           <h1 className="text-4xl font-bold leading-tight sm:text-5xl">
-            האתר של הצוות עלה לאוויר
-            <span className="cursor ms-2" aria-hidden />
+            <span className="shimmer">בדיקה האם עובד</span>
+            <span className="bounce-emoji ms-3" aria-hidden>🚀</span>
           </h1>
           <p className="text-lg text-muted">
             זה דף פתיחה זמני. ספרו ל-Claude איזו בעיה בבית הספר אתם פותרים,
