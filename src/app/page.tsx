@@ -40,6 +40,12 @@ export default function Home() {
             </li>
           </ul>
           <Link
+            href="/exams"
+            className="mt-2 w-fit border border-mint bg-mint px-5 py-2 font-mono text-ink transition hover:opacity-80"
+          >
+            ללוח המבחנים ←
+          </Link>
+          <Link
             href="/guestbook"
             className="mt-2 w-fit border border-mint px-5 py-2 font-mono text-mint transition hover:bg-mint hover:text-ink"
           >
